@@ -44,4 +44,4 @@ If you find these tools helpful, please support and share the website:
 🔁 Share the website with your friends
 🌍 Visit the tools regularly
 
-Your support helps keep these tools free, fast, and secure.
+Your support helps keep these tools free, fast, and secured.
